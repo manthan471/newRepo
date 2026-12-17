@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus ERP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>Campus<span>ERP</span></h2>
+    <p class="menu-title">MAIN MENU</p>
+    <nav>
+      <button class="nav-link active" data-page="dashboard">▦ Dashboard</button>
+      <button class="nav-link" data-page="students">♙ Students</button>
+      <button class="nav-link" data-page="faculty">♧ Faculty</button>
+      <button class="nav-link" data-page="attendance">◷ Attendance</button>
+      <button class="nav-link" data-page="fees">₹ Fees</button>
+      <button class="nav-link" data-page="notices">▤ Notices</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="avatar">AD</div>
+      <div><strong>Admin User</strong><small>Administrator</small></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="small-heading">COLLEGE MANAGEMENT SYSTEM</p>
+        <h1 id="page-heading">Dashboard</h1>
+      </div>
+      <div class="top-right">
+        <span id="today"></span>
+        <div class="avatar">AD</div>
+      </div>
+    </header>
+
+    <section id="content"></section>
+  </main>
+
+  <div class="modal" id="student-modal">
+    <div class="modal-box">
+      <div class="modal-heading">
+        <div><h2>Add Student</h2><p>Enter the student's basic information.</p></div>
+        <button class="close" id="close-modal">×</button>
+      </div>
+      <form id="student-form">
+        <label>Student name</label>
+        <input id="student-name" type="text" placeholder="Enter full name" required>
+        <label>Student ID</label>
+        <input id="student-id" type="text" placeholder="e.g. STU006" required>
+        <label>Department</label>
+        <select id="student-dept">
+          <option>Computer Engineering</option>
+          <option>Information Technology</option>
+          <option>Mechanical Engineering</option>
+          <option>Electronics</option>
+        </select>
+        <button class="btn primary full" type="submit">Save Student</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
